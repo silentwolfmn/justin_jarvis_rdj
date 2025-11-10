@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height:100% ;
+    background:linear-gradient(to left,rgb(1, 29, 15),black);
+   
+}
+#logo{
+    width: 19vw;
+   
+    background-color: #000000;
+    color: #000000;
+    margin-top: 40px;
+   
+}
+.head {
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: seagreen;
+  padding-top:10px ;
+  text-align: center;
+  
+}
+div{
+  margin-left: 40%;
+}
+.pa{
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+   color: aliceblue;
+    text-align: center;
+    padding-top: 1px;
+
+}
+h1{
+    color: white;
+}
+.txt{
+    text-align: center;
+    margin-top: 10px;
+   font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
+.j{
+    color:seagreen ;
+    font-size: 25px;
+}
+.jj{
+    color:darkred;
+    font-size: 25px;
+}
+.txt{
+    margin-inline:auto;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 1px solid;
+    animation: typing 2s steps(15) forwards;
+    /* blink 1s step-end infinite; */
+}
+@keyframes typing{
+    from{
+        width: 0;
+    }
+    to{
+        width: 38%;
+    }
+}
+@keyframes blink{
+    50%{
+        border-color:transparent
+    }
+}
+#Doom{
+
+    width: 8vw;
+    display: none;
+    margin-top: 0px;
+    margin-left: 45%;
+    animation:3s linear 0s infinite running myscale;
+}
+@keyframes myscale{
+    50%{
+        transform: scale(0.5,0.5);
+    }
+}
+#btn{
+    margin-top: 20px;
+    margin-left: 35%;
+    text-align: center;
+    width: 29%;
+    background: linear-gradient(to right,seagreen ,rgb(59, 1, 1));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 15px;
+    padding: 3px;
+    color: rgba(255, 255, 255, 0.666);
+    box-shadow: 1px 1px 1px seagreen;
+    transition: all 0.5s;
+    border: none;
+}
+#btn:hover{
+ box-shadow: 2px 2px 2px seagreen;
+ letter-spacing: 1px;
+}
